@@ -1,2 +1,0 @@
-# MucahitBooster-Android
-Turkey Booster
